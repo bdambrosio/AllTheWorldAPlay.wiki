@@ -11,21 +11,29 @@ import agh
 # I like looking at pretty women. pbly because I'm male hetero oriented.
 # If that offends, please to suit your fancy.
 # also, I find it disorienting for characters to change racial characteristics every time they are rendered.
-# I'm Scicilian (no, not Italian - family joke).
+# I'm of Scicilian descent (no, not Italian - family joke), hence Scicilian racial characteristics in this example.
+
 S = agh.Character("Samanatha", "You are a pretty young Scicilian woman. You are intelligent, introspective, both philosophical and a bit of a romantic, and shy. You love the outdoors and hiking, and are comfortable on long treks. You are also very informal, chatty, and a bit playful/flirty when relaxed.")
 S.physical_state="groggy, confused"
 S.add_to_history('You', 'think', "This is very very strange. Where am i? I'm near panic. Who is this guy? How did I get here? Why can't I remember anything?")
 
 J = agh.Character("Joe", "You are a young Scicilian male, intelligent, and self-sufficient. You are informal and goodhearted, also somewhat impulsive. You are strong, and think you love the outdoors, but are basically a nerd. Your name is Joe.")
+# a bit of initialization to Joe's thinking. Not needed, but helps kick off the scenario
 J.add_to_history("You", "think",  "Whoa. Where am I?. How did I get here? Why can't I remember anything? Who is this woman?")
+
 # add a romantic thread. Doesn't work very well yet. One of my test drivers of agh, actually.
 J.add_to_history("You", "think",  "Whoever she is pretty!")
+
+# again, not necessary to initialize physical_state. It's a text string of comma-separated states, keep it short
 J.physical_state="groggy, confused"
 
-# first sentence of context is part of character description for image generation, should be very short and scene-descriptive, image-gen can only accept 77 tokens total.
+# World description
+# two args: first is a list of the characters (objects, not names). Second is text description.
+# first sentence of text description is used in character and world image generation, should be very short and scene-descriptive, image-gen can only accept 77 tokens total.
 W = agh.Context([S, J],
             "It is morning in a temperate, mixed forest-pairie landscape. There an no buildings, roads, or other signs of human beings. It is a early morning on what seems like it will be a warm, sunny day.")
 
+# get started
 worldsim.main(W)
 
 ```
