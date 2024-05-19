@@ -1,4 +1,5 @@
-This is what a play file looks like:
+This is what a play file looks like. Read the comments carefully about what various parts of the text do.
+Note that for now, the image generator only looks at 77 tokens of input, so the parts of character and world dscp (the first sentence or two) must be concise:
 
 ```python
 import worldsim
