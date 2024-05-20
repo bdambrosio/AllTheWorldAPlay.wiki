@@ -1,4 +1,4 @@
-LLM: This is not a lightweight wrapper on your favorite RP fine-tune. Characters have state, memories, needs, and intentions, all maintained by the LLM, often through meta-analysis of it's own output. The world ('Context') also has multiple evolving aspects to maintain.
+LLM: This is not a lightweight wrapper on your favorite RP fine-tune. Characters have state, memories, needs, and intentions, all maintained by the LLM, often through meta-analysis of it's own output. The world ('Context') also has multiple evolving aspects to maintain. On the other hand, only needs ~ 3k context at the moment.
 
 I generally don't see good results with less than a 6 bit quant, even of the biggest models. I've gotten pretty good results with 8Bs like (I run both 16 bit, but an 8bit quant would pbly work):
 
