@@ -5,4 +5,4 @@ This will grow, maybe.
 
 LLM needs [[LLM backend]]
 
-Character definition [[Character]]
+Character definition [[Characters]]
