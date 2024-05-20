@@ -25,3 +25,17 @@ Oh, and yeah, sorry, no capability to follow an hf path, you have to download mo
 TabbyAPI: ATWAP uses the TabbyAPI on port 5000, but doesn't work well will Tabby. Looks like most models derived from Llama-3 use the same chat_template, one that references, BUT DOESN'T DEFINE, 'add_generation_prompt'. That's pbly the problem - TabbyAPI is treating the undefined as True, hf tokenizer treats it as False. For my prompts, at least, Llama-3 works better with False (ie, no trailing empty Assistant message). So if you want to use Tabby or OLlama, you could probably just edit your tokenizer_config.json chat-template jinja to define the variable as False. And if you don't understand what I just said, I pbly don't either. Not my area.
 
 Sorry about the custom server wrapper with no GGUF support, I'll fix that in upcoming releases, support for llama.cpp is pretty easy also. Holler if you want it.
+
+LLMs I've tried:
+
+- llama-3-8B-Instruct - OK
+- Hermes-2-Theta-Llama-3-8B, Ok
+- llama-3-70B-Instruct-exl2 (8bit) - ok
+- dolphin-2.9-llama3-8b, ok
+- llama-3-70B-Instruct-GPTQ, Great dialog!
+- Smaug-Mixtral-8.0bpw-exl2, No, Exception, jinja error on server
+- dolphin-2.9.1-yi-1.5-34b-exl2 - ok
+- command-r-plus-6.0bpw-exl2: can't load, (need to do explicit vRam allocation across gpus)
+- llama-3-Smaug-8B, OK. 
+- Yi-1.5-34B-Chat-exl2, ok
+- mistral-7B-v0.2, can't load, tbd
