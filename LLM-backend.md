@@ -1,8 +1,18 @@
-LLM: This is not a lightweight wrapper on your favorite RP fine-tune. Characters have state, memories, needs, and intentions, all maintained by the LLM, often through meta-analysis of it's own output. The world ('Context') also has multiple evolving aspects to maintain. On the other hand, only needs ~ 3k context at the moment.
+LLM: This is not a lightweight wrapper on your favorite RP fine-tune. Characters have state, memories, needs, and intentions, all maintained by the LLM, often through meta-analysis of it's own output. That means lots of prompts. I've tried to be robust across model variations, but in general bigger models work better.
+The world ('Context') also has multiple evolving aspects to maintain. On the other hand, ATWAP only needs ~ 3k context at the moment.
 
-I generally don't see good results with less than a 6 bit quant, even of the biggest models. I've gotten pretty good results with 8Bs like (I run both 16 bit, but an 8bit quant would pbly work):
+I usually run with:
 
-dolphin-2.9-llama3-8b (both run 16 bit, but an 8bit quant would pbly work)
+* dolphin-2.9.1-yi-1.5-34b-exl2 (my own 8 bit quant), faster than you can follow w/o stepping. (RTX6000 Ada)
+Wonderful dialog, good action mix, insightful characters.
+
+Llama-3-70B pbly good too.
+I generally don't see good results with less than a 6 bit quant, even of the biggest models. 
+
+I've sometimes gotten ok results with 8Bs. If a scenario isn't going well, just kill it and start over.
+I run below 16 bit, but an 8bit quant would pbly work):
+
+dolphin-2.9-llama3-8b
 Hermes-2-Theta-Llama-3-8B
 llama-3-Smaug-8B Smaug
 
