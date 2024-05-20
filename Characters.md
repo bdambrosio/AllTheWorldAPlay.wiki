@@ -1,4 +1,6 @@
-This is what a play file looks like. Read the comments carefully about what various parts of the text do, this is the closest thing to documentation at the moment.
+This is what a play file looks like. 
+It's probably out of date, look at lost.py in src for latest.
+Read the comments carefully about what various parts of the text do, this is the closest thing to documentation at the moment.
 Note that for now, the image generator only looks at 77 tokens of input, so the parts of character and world dscp (the first sentence or two) must be concise:
 
 ```python
