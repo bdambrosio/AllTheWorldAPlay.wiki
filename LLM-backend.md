@@ -12,8 +12,8 @@ I generally don't see good results with less than a 6 bit quant, even of the big
 I've sometimes gotten ok results with 8Bs. If a scenario isn't going well, just kill it and start over.
 I run below 16 bit, but an 8bit quant would pbly work):
 
-dolphin-2.9-llama3-8b
-Hermes-2-Theta-Llama-3-8B
+dolphin-2.9-llama3-8b - exl2 8 bit - yay!
+Hermes-2-Theta-Llama-3-8B - exl2 8 bit runs fast and well.
 llama-3-Smaug-8B Smaug
 
 I usually run with:
