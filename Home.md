@@ -6,3 +6,5 @@ This will grow, maybe.
 LLM needs [[LLM backend]]
 
 Character definition [[Characters]]
+
+Character direction (specifying a character's goal, task, or act) [[Direction]]
