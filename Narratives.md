@@ -1,0 +1,8 @@
+plays (files in src/plays) now have three components: the <play>.py file in the plays directory, a <map>.py file in the scenarios subdirectory (which should and will eventually be renamed to map), and an optional scripted <play>.json file in the narratives subdirectory. The scenario (map) is referenced directly in the play file via an include, so you can use any map with any play file. The narrative (for now), if present, must have the same name (except for the .json extension) as the play, must be in the narratives subdirectory of the plays directory, and will be autochecked on play load. If a matching .json is present, it will automatically be run following play load, to generate a more scripted multi-act 'play'. 
+
+Each act is composed of a number of scenes, and in each scene the actors in that scene are each given a goal. They then each attempt to carry out that goal to the best of their ability.
+
+## Creating a play, map, or narrative file
+The easiest way to create a play is to give a good chat engine one of the existing examples, and then tell it to create whatever play you want, using that example for format. Most chat models these days will do a pretty good job.
+
+Same for maps and narratives! for a map, give it a map as a format example and a play you want a new map for. Maybe provide some hints about the kinds of resources and terrains you want. For a narrative, give it both the play and the map you want to create the narrative for, as well as a sample narrative to specify the format to copy. I'll probably automate these in future, but if you can't figure this out, you probably never got the code running anyway, so... (this is not snark, it is an admission of the horrible state of the software and related documentation).
